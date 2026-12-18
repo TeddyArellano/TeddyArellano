@@ -1,118 +1,139 @@
 <h1 align="center">👋 ¡Hola! Soy Teddy Arellano</h1>
-<h3 align="center">Data & AI Engineer in the making · Full Stack Developer · STEM Content Creator</h3>
+<h3 align="center">AI & Data Engineer · Full Stack Developer · Creador de contenido STEM</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Computer+Systems+Engineering+%40+IPN-ESCOM;Data+Engineering+%7C+Analytics+%7C+AI+Agents;Full+Stack+Developer+%7C+Python+%7C+React;STEM+Content+Creator+%40+%40teddyarellano;Building+data-driven+tech+for+real+impact" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Ingeniero+en+Sistemas+Computacionales+%40+IPN-ESCOM;LLM+Apps+%7C+Agentes+%7C+Computer+Vision;Data+Engineering+%7C+Azure+%7C+Power+BI;Full+Stack+%7C+TypeScript+%7C+Python+%7C+Kotlin;Construyo+con+Claude+Code+todos+los+d%C3%ADas" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header"/>
+  <a href="https://www.linkedin.com/in/jarellanojr"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:jarellanojr2109@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.instagram.com/teddyarellano/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://www.tiktok.com/@teddyarellano"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
+  <a href="https://www.youtube.com/@teddy_arellano"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+  <a href="https://linktr.ee/teddyarellano"><img src="https://img.shields.io/badge/Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white" /></a>
 </p>
 
 ---
 
 ### 🧠 Sobre mí
 
-Soy **Teddy** — estudiante de **Ingeniería en Sistemas Computacionales** en el **IPN-ESCOM** (CDMX), apasionado por convertir datos en decisiones. Trabajo en la intersección entre el **análisis de datos**, la **ingeniería de software** y la **inteligencia artificial**, y disfruto compartir todo lo que aprendo con la comunidad STEM.
+Soy **Teddy**, egresado de **Ingeniería en Sistemas Computacionales** del **IPN-ESCOM** en la Ciudad de México. Construyo productos de punta a punta en el cruce de la **inteligencia artificial**, los **datos** y el **desarrollo full stack**: desde un clasificador de NLP o un pipeline en Azure hasta la app, el backend y el despliegue.
 
-<table align="center">
-  <tr align="center">
-    <td width="33%"><h1>🎓</h1><h3>Estudios</h3>ISC @ IPN-ESCOM<br><sub>CDMX · Egreso Dic 2026</sub></td>
-    <td width="33%"><h1>📊</h1><h3>Enfoque</h3>Data · IA<br><sub>Full Stack Development</sub></td>
-    <td width="33%"><h1>🎥</h1><h3>Creador</h3>Comunidad STEM<br><sub>vida universitaria · tech tips</sub></td>
-  </tr>
-</table>
+También hago videos para la comunidad STEM: vida universitaria, programación y herramientas de IA.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Data_Engineering-00B4D8?style=for-the-badge&logo=apacheairflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Analytics_%26_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/AI_%2F_LLM_Agents-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Full_Stack-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-</p>
+- 🎓 **ISC @ IPN-ESCOM** · materias concluidas en diciembre de 2026
+- 📜 **[Microsoft Certified: Azure AI Fundamentals (AI-900)](https://learn.microsoft.com/en-us/users/jarellanojr/credentials/7ac4f518672f9182)**
+- 🌎 Español (nativo) · Inglés (B2)
+- 💼 **Abierto a oportunidades** en IA, datos y desarrollo de software
 
 ---
 
-### 🏆 Logros & Reconocimientos
+### 💼 Experiencia
 
-🥇 **[1er Lugar — Claude Impact Lab CDMX](https://www.linkedin.com/feed/update/urn:li:activity:7452090772432179200/)**
-> Construimos **[GeoJusticia](https://github.com/TeddyArellano/GeoJusticia-Claude-Impact-Lab-CDMX)**, una plataforma que usa datos de **Locatel (0311)** para transformar reportes ciudadanos en información territorial accionable, ayudando a las alcaldías a priorizar problemas urbanos y evitar reportes duplicados mediante analítica de datos. Construido en un solo día con datasets reales de gobierno. 🇲🇽
+**Data Strategy Intern · Sempra Infraestructura** <sub>feb 2026 – dic 2026</sub>
+- Pipeline de datos de mercados energéticos en **Azure ML → Data Lake → Power BI**: 5 fuentes integradas, sin cargas manuales.
+- ~15 dashboards de **Power BI** bilingües para directivos, con un tracker de uso propio para medir su adopción.
+- Clasificador de proyectos con **embeddings + scikit-learn** (~97% de exactitud en datos reservados, con revisión humana).
+- Apps y automatizaciones en **Power Apps**, **Power Automate** y **GitHub Actions**.
 
-🎖️ **[IBM Z Student Ambassador](https://www.linkedin.com/feed/update/urn:li:activity:7373084641546670080/)**
-> Badges **IBM Z Concepts** y **Advanced** en tecnologías mainframe; promoción del *enterprise computing* a través de divulgación académica y en redes.
+**Co-Founder & CTO · Koru** (startup en etapa inicial) <sub>may 2026 – sep 2026</sub>
+- Arquitectura y desarrollo de la plataforma de renta de vehículos [korurent.com](https://korurent.com): monorepo con 3 apps en **Next.js** sobre **Supabase**, permisos por rol y por fila, pruebas e2e con Playwright.
+- Microservicio de contratos digitales (**Fastify**, PostgreSQL) y prototipo de agente de voz y WhatsApp con **Claude**.
 
-🎓 **CETIEM — Student Program**
-> Organización de eventos tecnológicos que conectan a estudiantes con la industria y participación en eventos tech de la CDMX.
+**Computer Vision Engineer (contrato) · ARVI AI** <sub>jun 2026 – jul 2026</sub>
+- Sistema de detección en vivo con **YOLO11**, ByteTrack y OpenCV en 3 cámaras, operado durante un mes de partidos del Mundial 2026: más de 10,000 detecciones.
+- Co-construí la plataforma de monitoreo: **FastAPI** en Cloud Run y dashboard en **Next.js**.
 
-🛒 **Ex-Fundador & E-Commerce Manager — ShopWTM**
-> Atendí a 1,500+ clientes en 13 meses optimizando campañas con métricas (CPC, CTR, ROAS).
-
----
-
-### 🎥 Content Creator
-
-Comparto mi día a día como estudiante de tecnología, consejos para programadores y cobertura de eventos tech (IBM Innovation Day, Hackathon de Talent Land, brigadas de soporte comunitario) para impulsar a la **comunidad STEM** en México.
-
-<p align="center">
-  <a href="https://linktr.ee/teddyarellano"><img src="https://img.shields.io/badge/Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white" /></a>
-  <a href="https://www.instagram.com/teddyarellano/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://www.tiktok.com/@teddyarellano"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
-  <a href="https://www.youtube.com/@teddy_arellano"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
-</p>
+**Full Stack Developer · PrintaLab 3D** <sub>mar 2025 – ago 2025</sub>
+- Plataforma de e-commerce y aprendizaje en línea con **React**, **Node.js** y **PostgreSQL**.
 
 ---
 
-### 🚀 Proyectos Destacados
+### 🚀 Proyectos destacados
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
-| 🏆 **[GeoJusticia](https://github.com/TeddyArellano/GeoJusticia-Claude-Impact-Lab-CDMX)** | Plataforma ganadora del Claude Impact Lab CDMX: convierte reportes ciudadanos (Locatel 0311) en analítica territorial para priorización urbana. | Python, Jupyter, HTML/JS, Data Analysis |
-| 🌐 **[ESCOMPARTE](https://github.com/TeddyArellano/ESCOMPARTE)** | Plataforma full-stack para la comunidad ESCOM-IPN para intercambiar, donar y vender componentes electrónicos. Metodologías ágiles (Kanban, Design Thinking). | React, Node.js, PostgreSQL |
-| 📚 **[PolilibroApp](https://github.com/TeddyArellano/PolilibroApp)** | App Android educativa para Cálculo con asistente de IA (OpenAI) y guía personalizada. | Kotlin, OpenAI API |
-| 🎵 **[Afinador Musical FFT](https://github.com/TeddyArellano/Afinador-Musical-FFT)** | Afinador en tiempo real usando la Transformada Rápida de Fourier para detección de frecuencias. | Python, DSP |
-| 🧮 **[Algoritmos & Optimización](https://github.com/TeddyArellano?tab=repositories)** | Programación dinámica (Independent Set) y scheduling en multiprocesadores homogéneos. | Python, Análisis de Algoritmos |
+| 🗣️ **XP-SPEAK** <br><sub>Trabajo Terminal · repo privado</sub> | App Android para practicar inglés hablado (A1/A2): tutor conversacional con IA, evaluación de pronunciación por fonema, repetición espaciada y gamificación. Funciona offline-first. Co-desarrollada en equipo de dos; 310 pruebas unitarias y SUS de 86.6/100 con 25 estudiantes. | Kotlin, Jetpack Compose, Room, Node.js, Azure OpenAI, Azure AI Speech, Firebase |
+| 📩 **InstaGain** <br><sub>en producción · repo privado</sub> | Plataforma propia que automatiza respuestas y DMs en Instagram con la API oficial: disparadores por comentario, editor visual de flujos y métricas. Más de 9,300 comentarios captados y 3,500 personas atendidas en mi cuenta. Arquitectura hexagonal, 670+ tests. | TypeScript, Node.js, Fastify, SQLite, Railway |
+| 🏆 **[GeoJusticia](https://github.com/TeddyArellano/GeoJusticia-Claude-Impact-Lab-CDMX)** | 1er lugar en el Claude Impact Lab CDMX. Convierte reportes ciudadanos (Locatel 0311) en analítica territorial para priorizar problemas urbanos. Construida en un día con datos reales de gobierno. [Demo](https://geojusticia-claude-impact-lab-cdmx.vercel.app/) · [Video](https://youtu.be/8pO6592fX8I) | Python, HTML/JS, análisis de datos |
+| 🎬 **[Video Editor](https://github.com/TeddyArellano/video-editor-teddyarellano)** | Editor autónomo de videos verticales con Claude Code: transcribe, elige tomas, corta, corrige color y compone subtítulos y efectos en Remotion. Incluye una app de escritorio para ajustes a mano. | TypeScript, Remotion, Claude Code |
+| 🌐 **[ESCOMPARTE](https://github.com/TeddyArellano/ESCOMPARTE)** | Plataforma para que la comunidad de ESCOM intercambie, done y venda componentes electrónicos y material académico. | React, Node.js, PostgreSQL |
+| 🎵 **[Afinador Musical FFT](https://github.com/TeddyArellano/Afinador-Musical-FFT)** | Afinador en tiempo real que detecta frecuencias con la Transformada Rápida de Fourier. | Python, DSP |
+| 🧮 **Algoritmos** | [Independent Set con programación dinámica](https://github.com/TeddyArellano/Dynamic-Programming-Independent-Set) y [scheduling en multiprocesadores homogéneos](https://github.com/TeddyArellano/Homogeneous-Multiprocessor-Scheduling). | Python |
 
 ---
 
-### 🧰 Stack Tecnológico
+### 🏆 Logros y comunidad
+
+🥇 **[1er lugar — Claude Impact Lab CDMX](https://www.linkedin.com/feed/update/urn:li:activity:7452090772432179200/)** <sub>abr 2026</sub>
+> Con **[GeoJusticia](https://github.com/TeddyArellano/GeoJusticia-Claude-Impact-Lab-CDMX)**, una plataforma funcional construida en un solo día con datasets reales de gobierno. 🇲🇽
+
+🎓 **Google Student Ambassador 2026** <sub>ago – dic 2026</sub>
+> Compartí más de 10 herramientas de Gemini con estudiantes en videos cortos que suman más de 100,000 vistas.
+
+🎖️ **[IBM Z Student Ambassador](https://www.linkedin.com/feed/update/urn:li:activity:7373084641546670080/)**
+> Insignias **IBM Z Concepts** y **Advanced**; divulgación de mainframe y cómputo empresarial en el campus y en redes.
+
+🤝 **CETIEM — Student Program**
+> Organización de eventos de tecnología que acercan a los estudiantes con la industria.
+
+---
+
+### 🎥 Creador de contenido
+
+Comparto mi día a día en tecnología, consejos para quienes estudian programación, herramientas de IA y cobertura de eventos tech para impulsar a la **comunidad STEM** en México. Varias de mis herramientas nacen de ahí: [InstaGain](#-proyectos-destacados) atiende mis comentarios y mi [editor de video](https://github.com/TeddyArellano/video-editor-teddyarellano) arma mis reels.
+
+---
+
+### 🧰 Stack tecnológico
 
 <h4 align="center">Lenguajes</h4>
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>&nbsp;
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>&nbsp;
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>&nbsp;
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>&nbsp;
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
 
-<h4 align="center">Data, Analytics & AI</h4>
+<h4 align="center">IA y datos</h4>
 <p align="center">
+  <img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=claude&logoColor=white"/>&nbsp;
+  <img src="https://img.shields.io/badge/Azure_OpenAI-0078D4?style=for-the-badge&logoColor=white"/>&nbsp;
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>&nbsp;
+  <img src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=ultralytics&logoColor=white"/>&nbsp;
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>&nbsp;
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>&nbsp;
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>&nbsp;
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>&nbsp;
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/Matplotlib-00426A?style=for-the-badge&logo=matplotlib&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black"/>
 </p>
 
-<h4 align="center">Web & Mobile</h4>
+<h4 align="center">Web y móvil</h4>
 <p align="center">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>&nbsp;
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>&nbsp;
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>&nbsp;
+  <img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white"/>&nbsp;
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>&nbsp;
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white"/>&nbsp;
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
 </p>
 
-<h4 align="center">Bases de Datos & Herramientas</h4>
+<h4 align="center">Cloud, bases de datos y herramientas</h4>
 <p align="center">
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logoColor=white"/>&nbsp;
+  <img src="https://img.shields.io/badge/Google_Cloud_Run-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>&nbsp;
+  <img src="https://img.shields.io/badge/Power_Platform-742774?style=for-the-badge&logoColor=white"/>&nbsp;
   <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>&nbsp;
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white"/>&nbsp;
+  <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white"/>&nbsp;
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>&nbsp;
+  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white"/>&nbsp;
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>&nbsp;
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>&nbsp;
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white"/>
 </p>
 
 ---
@@ -128,21 +149,13 @@ Comparto mi día a día como estudiante de tecnología, consejos para programado
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TeddyArellano&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com/?user=TeddyArellano&theme=tokyonight" />
 </p>
 
 ---
 
-### 📬 Conecta conmigo
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/jarellanojr"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://linktr.ee/teddyarellano"><img src="https://img.shields.io/badge/Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white" /></a>
-  <a href="https://www.instagram.com/teddyarellano/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://www.tiktok.com/@teddyarellano"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
-  <a href="https://www.youtube.com/@teddy_arellano"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
-  <a href="mailto:jarellanojr2109@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/TeddyArellano"><img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white" /></a>
+  ¿Tienes un proyecto o una vacante de IA, datos o desarrollo? Escríbeme por <a href="https://www.linkedin.com/in/jarellanojr">LinkedIn</a> o a <a href="mailto:jarellanojr2109@gmail.com">jarellanojr2109@gmail.com</a>.
 </p>
 
 <p align="center">
